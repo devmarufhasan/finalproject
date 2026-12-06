@@ -102,4 +102,4 @@ app.delete('/api/boards/:id', requireAuth, async (req, res, next) => {
   } catch (error) { next(error); }
 });
 app.use((error, _req, res, _next) => { console.error(error); res.status(500).json({ error: 'Something went wrong. Please try again.' }); });
-app.listen(process.env.PORT || 5000, () => console.log(`Server running on http://localhost:${process.env.PORT || 5000}`));
+app.listen(process.env.PORT || 5001, () => console.log(`Server running on http://localhost:${process.env.PORT || 5001}`));
