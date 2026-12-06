@@ -1,0 +1,23 @@
+# Installed packages
+node_modules/
+
+# Environment variables (keep example files)
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+dist-ssr/
+coverage/
+
+# Logs
+logs/
+*.log
+
+# Local editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.local
